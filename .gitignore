@@ -2,3 +2,4 @@
 .venv/
 Resources/
 .ipynb_checkpoints/
+ec2-kp.pem
